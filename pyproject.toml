@@ -21,7 +21,7 @@ dependencies = [
   "packaging",
   "freezegun",
   "schedule",
-  "click==8.4.2",
+  "click==8.5.1",
 ]
 
 [project.urls]
