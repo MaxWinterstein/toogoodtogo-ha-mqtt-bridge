@@ -669,14 +669,14 @@ wheels = [
 
 [[package]]
 name = "tgtg"
-version = "0.19.0"
+version = "0.20.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7f/06/b71980fe72312e4028006f8f5e1112d6a095fd8e990d3376caae51516b10/tgtg-0.19.0.tar.gz", hash = "sha256:9cca55848fd2d00d11e5872b91831d107fee887ea3f5f46e43969f596c376503", size = 79791, upload-time = "2026-05-27T10:47:03.15Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/44/e8/8db86c1cc365d6bf78d822b87440fa6a462ac27c6231337c229033dec4ee/tgtg-0.20.1.tar.gz", hash = "sha256:88e3a594b8d5dea008598631ab5c25396c787f457089dc13fd54520bad83befd", size = 70602, upload-time = "2027-01-01T21:09:57.805Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/39/d0/aace60e9c18279327567e1b353944aaba436360260a636db3d61f1df14b7/tgtg-0.19.0-py3-none-any.whl", hash = "sha256:0ad439d9213c210b66a795eb6d1fa32671589e3ec4570e3c31cd430743c0e366", size = 23461, upload-time = "2026-05-27T10:47:01.585Z" },
+    { url = "https://files.pythonhosted.org/packages/23/26/fbb4a570ff97932feb8403b3fedca969b058edefeb08286cf01fab35a86e/tgtg-0.20.1-py3-none-any.whl", hash = "sha256:fd07e92b368f97fe6a4280785b40e020cd29ebf70c25003f4d1936bcc2ae7e2a", size = 24076, upload-time = "2027-01-01T21:09:56.066Z" },
 ]
 
 [[package]]
@@ -765,7 +765,7 @@ requires-dist = [
     { name = "paho-mqtt", specifier = "==2.1.0" },
     { name = "random-user-agent" },
     { name = "schedule" },
-    { name = "tgtg", specifier = "==0.19.0" },
+    { name = "tgtg", specifier = "==0.20.1" },
 ]
 
 [package.metadata.requires-dev]
